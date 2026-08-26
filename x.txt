@@ -5,3 +5,4 @@ x line 3
 x PROBE reopen-freshness 2026-08-25 10:0X
 x SECOND REMOTE CHANGE while dirty
 x remote change for startup-modal test
+x remote for option-a modal test
